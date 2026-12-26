@@ -239,8 +239,43 @@ footer{margin-top:44px;text-align:center}
   .logo-text .l1{font-size:21px}
 }
 
+/* ---------- tablet (768–1024px): keep the left sidebar, just slimmer ---------- */
+@media (max-width:1024px){
+  :root{--sidebar:210px}
+  .sidebar{padding:0 14px 20px}
+  .sidebar::before{margin:0 -14px 18px}
+  .logo{gap:8px}
+  .logo-badge{width:46px;height:46px;flex-basis:46px;border-radius:15px}
+  .logo-badge svg{width:32px;height:32px}
+  .logo-text .l1{font-size:19px}
+  .logo-text .l2{font-size:11px;letter-spacing:.06em}
+  nav a{min-height:48px;padding:9px 12px;gap:9px;font-size:15px}
+  .cat-btn{min-height:48px;padding:7px 10px;font-size:14px}
+  .main{padding:26px 18px 40px}
+  .hero{grid-template-columns:1.25fr 1fr;gap:16px}
+  .feature{padding:24px 18px 26px}
+  .feature h1{font-size:clamp(32px,4.2vw,44px)}
+  .feature .desc{font-size:15.5px}
+  .pickup{gap:11px;padding:13px 15px 13px 13px}
+  .pickup .ic{width:46px;height:46px;flex-basis:46px;border-radius:14px}
+  .pickup .ic svg{width:27px;height:27px}
+  .pickup h3{font-size:17px}
+  .cat-grid{gap:16px}
+  .cat{padding:18px}
+  .app-card{gap:10px;padding:12px}
+  .app-card .ic{width:40px;height:40px;flex-basis:40px}
+  .app-card h4{font-size:15px}
+  .app-card p{font-size:13px}
+}
+
+/* narrower tablet: sidebar stays, main content stacks for readability */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr}
+}
+
 /* ---------- phone / portrait: sidebar folds to the top ---------- */
-@media (max-width:820px){
+@media (max-width:700px){
   .shell{display:block}
   .sidebar{
     position:static;height:auto;overflow:visible;
@@ -248,6 +283,11 @@ footer{margin-top:44px;text-align:center}
     padding:0 16px 16px;
   }
   .sidebar::before{margin:0 -16px 16px}
+  .logo{gap:11px}
+  .logo-badge{width:54px;height:54px;flex-basis:54px;border-radius:17px}
+  .logo-badge svg{width:38px;height:38px}
+  .logo-text .l1{font-size:23px}
+  .logo-text .l2{font-size:12.5px;letter-spacing:.1em}
   nav{display:flex;flex-wrap:wrap;margin-top:16px}
   nav a{flex:1 1 auto;justify-content:center;min-height:46px;padding:8px 12px;font-size:15px}
   nav a:hover{transform:none}
