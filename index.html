@@ -139,6 +139,12 @@ nav a svg{width:20px;height:20px;flex:0 0 20px}
 .start-btn:hover{transform:translateY(2px);box-shadow:0 6px 0 #b93a42,0 10px 18px rgba(217,79,87,.35)}
 .start-btn:active{transform:translateY(6px);box-shadow:0 2px 0 #b93a42}
 .start-btn svg{width:24px;height:24px}
+.start-btn.is-soon{
+  background:#faf1e6;color:#a98a76;border:2.5px dashed #e8d3ba;
+  box-shadow:none;cursor:default;font-size:19px;letter-spacing:.06em;
+  padding:10px 18px;text-align:center;
+}
+.start-btn.is-soon:hover,.start-btn.is-soon:active{transform:none;box-shadow:none}
 
 /* ---------- right column of hero ---------- */
 .side{display:grid;gap:16px}
@@ -218,7 +224,7 @@ nav a svg{width:20px;height:20px;flex:0 0 20px}
 .app-card.is-soon{opacity:.72}
 .app-card.is-soon:hover{transform:none;border-color:#f6e8d8}
 .app-card .open.soon-label{color:#b39a8d;background:#faf1e6;border:1.5px dashed #e8d3ba;
-  border-radius:999px;padding:3px 12px;font-size:13px}
+  border-radius:999px;padding:3px 12px;font-size:13px;white-space:normal;text-align:center;line-height:1.45}
 .pickup.is-soon{opacity:.78}
 .pickup.is-soon:hover{transform:none}
 .pickup .soon{display:inline-block;vertical-align:2px;margin-left:8px;font-size:12px;font-weight:800;
@@ -408,7 +414,7 @@ footer{margin-top:44px;text-align:center}
           <div class="meta">
             <span>👥 2〜4人</span><span>🕐 約15分</span><span>🎓 卒業おめでとう！</span>
           </div>
-          <a class="start-btn" href="https://script.google.com/macros/s/AKfycbzukqINtRa90YRW0e6pNLUFkOaqYV6LFMBHYcgsBDiDSRjSQygHpDeTjzCuEnBIjSgReg/exec" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-dice"/></svg>スタート！</a>
+          <span class="start-btn is-soon" aria-label="思い出すごろくは3/10公開予定・準備中"><svg aria-hidden="true"><use href="#i-clock"/></svg>3/10公開予定・準備中</span>
         </section>
 
         <!-- おしらせ＋おすすめ -->
@@ -457,11 +463,11 @@ footer{margin-top:44px;text-align:center}
           </div>
           <p class="cat-sub">クラスみんなでワイワイ楽しもう</p>
 
-          <a class="app-card" href="https://script.google.com/macros/s/AKfycbzukqINtRa90YRW0e6pNLUFkOaqYV6LFMBHYcgsBDiDSRjSQygHpDeTjzCuEnBIjSgReg/exec" target="_blank" rel="noopener">
+          <div class="app-card is-soon" aria-label="思い出すごろく（3/10公開予定・準備中）">
             <span class="ic bg-pink"><svg aria-hidden="true"><use href="#i-dice"/></svg></span>
             <span><h4>思い出すごろく</h4><p>3年間の思い出をスゴロクでふりかえろう</p></span>
-            <span class="open">あそぶ ›</span>
-          </a>
+            <span class="open soon-label">3/10公開予定・準備中</span>
+          </div>
           <a class="app-card" href="https://script.google.com/a/macros/obu-c.ed.jp/s/AKfycbxzqgHQvBbh22VqxGKof2McSB9cF2fZguwuEMQtckgZ-Tmkl7rvWUSFn_JHj-sTth-tkg/exec" target="_blank" rel="noopener">
             <span class="ic bg-yellow"><svg aria-hidden="true"><use href="#i-mic"/></svg></span>
             <span><h4>面接官シミュレーター</h4><p>面接の練習を、楽しく何度でも</p></span>
